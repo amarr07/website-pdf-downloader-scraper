@@ -192,10 +192,6 @@ Example output:
 4. Push to branch (`git push origin feature/improvement`)
 5. Create a Pull Request
 
-## 📄 License
-
-This project is released under the MIT License. See LICENSE file for details.
-
 ## 🙏 Acknowledgments
 
 - CEO Assam for providing public access to electoral roll data
